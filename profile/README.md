@@ -1,0 +1,19 @@
+# HOLOZTEK
+
+**Projecting information into meaningful views.**
+
+> One source. Many views. Deeper understanding.
+
+HOLOZTEK is an independent project by
+[ttake-55](https://github.com/ttake-55),
+focused on open-source Zabbix widgets and visualization tools.
+
+Zabbixが持つ情報を、理解と判断につながるビューへ投影します。
+
+## Projects
+
+Projects will be published here as they become available.
+
+## License
+
+Each project is distributed under the license specified in its repository.
