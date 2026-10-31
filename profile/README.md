@@ -14,6 +14,16 @@ Zabbixが持つ情報を、理解と判断につながるビューへ投影し�
 
 Projects will be published here as they become available.
 
+## Development Approach
+
+HOLOZTEK uses AI agents for specification drafting, coding, testing, and code review.
+
+Human responsibilities include project direction, requirements decisions, user-oriented testing, and final release approval.
+
+**AI tools:** ChatGPT, Claude Code, and OpenAI Codex.
+
+Our primary focus is delivering useful visualization tools for Zabbix.
+
 ## License
 
 Each project is distributed under the license specified in its repository.
